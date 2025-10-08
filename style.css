@@ -1,0 +1,233 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #f8b500, #fff6e0);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #333;
+}
+
+/* 🧁 Profile Card */
+.card {
+  background: #fff3e0;
+  border-radius: 20px;
+  max-width: 370px;
+  width: 100%;
+  margin: 40px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  text-align: center;
+  color: #333;
+  padding: 20px 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 10px auto;
+  border: 4px solid #f39c12;
+  transition: 0.3s;
+}
+
+.card img:hover {
+  transform: scale(1.1);
+  border-color: #e67e22;
+}
+
+/* 🍩 Text Styling */
+.title {
+  color: #d35400;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.Company {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+h4 {
+  color: #e67e22;
+  margin-top: 10px;
+}
+
+/* ✉️ Buttons and Links */
+.email-button {
+  background: #e67e22;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.email-button:hover {
+  background: #d35400;
+}
+
+.blog-button {
+  background: #f39c12;
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  margin-bottom: 30px;
+}
+
+.blog-button:hover {
+  background: #e67e22;
+  transform: scale(1.05);
+}
+
+/* 🌐 Social Icons */
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 15px 0;
+}
+
+.social-icons a {
+  color: #e67e22;
+  font-size: 1.6rem;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #d35400;
+  transform: scale(1.2);
+}
+
+/* 📰 Blog Cards Container */
+.blog-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+}
+
+/* 🍕 Blog Card */
+.blog-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  max-width: 340px;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.blog-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* 🍰 Blog Content */
+.blog-content {
+  padding: 20px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+/* 🎨 Tag Colors */
+.tag.tech { background: #e67e22; }    /* For "Food" */
+.tag.gadgets { background: #f39c12; } /* For "Recipe" */
+.tag.audio { background: #c0392b; }   /* For "Dessert" */
+
+.blog-content h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #222;
+}
+
+.blog-content p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #555;
+}
+
+/* 👩 Author Section */
+.author {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.author img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: 10px;
+}
+
+.author-info h5 {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.author-info small {
+  font-size: 0.8rem;
+  color: #999;
+}
+
+/* 🔙 Back Button */
+.back-button {
+  display: inline-block;
+  margin: 30px auto;
+  background: #e67e22;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.back-button:hover {
+  background: #d35400;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .blog-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+h1 {
+  color: #e67e22;
+  text-align: center;
+  margin-bottom: 40px;
+}
